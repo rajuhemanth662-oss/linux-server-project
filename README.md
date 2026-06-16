@@ -1,4 +1,4 @@
-# Linux Server Setup Project
+# Ubuntu Nginx Web Server Setup project
 
 ## Completed Tasks
 - Updated Ubuntu
